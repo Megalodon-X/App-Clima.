@@ -1,0 +1,60 @@
+/* Le damos un fondo de cielo al cuerpo de la página */
+body {
+    background: linear-gradient(135deg, #74ebd5, #acb6e5); 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+    margin: 0;
+}
+
+/* La tarjeta blanca del medio */
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombrita elegante */
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-top: 0;
+}
+
+.caja-busqueda {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#input-ciudad {
+    flex: 1; /* Hace que la caja ocupe el mayor espacio posible */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+#boton-buscar {
+    padding: 10px 15px;
+    background-color: #007BFF; /* Azul botón */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#boton-buscar:hover {
+    background-color: #0056b3;
+}
+
+#resultado {
+    margin-top: 20px;
+    color: #444;
+}
